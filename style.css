@@ -1,0 +1,15 @@
+body {
+    background-color: #cfcfcf;
+    color: #000000;
+    font-family: Montserrat, sans-serif;
+    padding-top: 70px;
+}
+
+.section-pink {
+    background-color: #cfcfcf;
+    padding-top: 80px;
+}
+
+footer {
+    text-align: center;
+}
